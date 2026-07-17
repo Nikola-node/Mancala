@@ -1,5 +1,3 @@
-import Text.Read (readMaybe)
-
 data Rose a = Node a [Rose a] deriving Show
 {-
 a = Node 1 [Node 2 [], Node 3 [Node 4 []], Node 5 []]
